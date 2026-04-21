@@ -1,5 +1,4 @@
 import flet as ft
-from models.user_model import register_user
 
 class RegisterView:
     def __init__(self, page: ft.Page, show_login=None):
