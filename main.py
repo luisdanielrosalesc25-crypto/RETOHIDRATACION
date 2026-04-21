@@ -1,3 +1,5 @@
+import os
+
 import flet as ft
 from views.hydration_view import HydrationView
 from views.login_view import LoginView
@@ -68,5 +70,16 @@ def main(page: ft.Page):
 
     page.add(tabs, ft.Divider(height=1, color=ft.Colors.BLUE_GREY_100), content)
     show_hydration(None)
+
+    if __name__ == "__main__":
+     ft.app(
+        target=main,
+        assets_dir="assets",
+        host="0.0.0.0",
+        view=None,
+        port=int(os.getenv("PORT", 8080))
+        )
+
+
 
 ft.run(main)
